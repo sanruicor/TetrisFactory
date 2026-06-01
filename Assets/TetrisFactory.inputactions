@@ -1,0 +1,45 @@
+{
+    "name": "TetrisFactory",
+    "maps": [
+        {
+            "name": "SportBillyBag",
+            "id": "853eab8e-6bde-4797-bdce-c0c83518dc52",
+            "actions": [
+                {
+                    "name": "ReleaseObject",
+                    "type": "Button",
+                    "id": "6a8df324-a365-4e74-8d7e-7a700eecbf89",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "dd62020d-1dd0-4242-b5bc-23f779ebbd5d",
+                    "path": "<OculusTouchController>{LeftHand}/primaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ReleaseObject",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "79af5cad-1260-495c-9360-3a190e4af383",
+                    "path": "<OculusTouchController>{RightHand}/primaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ReleaseObject",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
